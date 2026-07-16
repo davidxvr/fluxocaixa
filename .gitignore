@@ -1,0 +1,11 @@
+# Ignorar arquivos grandes de dados e testes locais
+*.csv
+*.xlsx
+*.pdf
+*.docx
+test*.js
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+*$py.class
